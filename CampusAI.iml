@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module-library">
+      <library name="opencv-4xx.jar">
+        <CLASSES>
+          <root url="file://$USER_HOME$/opencv/build/x64" />
+        </CLASSES>
+        <JAVADOC />
+        <NATIVE>
+          <root url="file://$USER_HOME$/opencv/build/java/x64" />
+        </NATIVE>
+        <SOURCES>
+          <root url="file://$USER_HOME$/opencv" />
+          <root url="file://$USER_HOME$/opencv/sources/modules/java/generator/android-21/java" />
+          <root url="file://$USER_HOME$/opencv/sources/modules/java/generator/android-24/java" />
+          <root url="file://$USER_HOME$/opencv/sources/modules/java/generator/android/java" />
+          <root url="file://$USER_HOME$/opencv/sources/modules/java/generator/src/java" />
+          <root url="file://$USER_HOME$/opencv/sources/modules/java/test/android_test/src" />
+          <root url="file://$USER_HOME$/opencv/sources/modules/java/test/common_test/src" />
+          <root url="file://$USER_HOME$/opencv/sources/modules/java/test/pure_test/src" />
+          <root url="file://$USER_HOME$/opencv/sources/platforms/maven/opencv-it/src/test/java" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/15-puzzle/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/camera-calibration/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/color-blob-detection/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/face-detection/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/image-manipulations/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/mobilenet-objdetect/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/qr-detection/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/tutorial-1-camerapreview/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/tutorial-2-mixedprocessing/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/tutorial-3-cameracontrol/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/tutorial-4-opencl/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/android/video-recorder/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/ant/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/eclipse/HelloCV/src" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/sbt/src/main/java" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/Histograms_Matching/back_projection" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/Histograms_Matching/histogram_calculation" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/Histograms_Matching/histogram_comparison" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/Histograms_Matching/histogram_equalization" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/BasicGeometricDrawing" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/HitMiss" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/Pyramids" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/Smoothing" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/changing_contrast_brightness_image" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/erosion_dilatation" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/morph_lines_detection" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/opening_closing_hats" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/threshold" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/threshold_inRange" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgProc/tutorial_template_matching" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/Filter2D" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/HoughLine" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/LaPlace" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/MakeBorder" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/SobelDemo" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/canny_detector" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/distance_transformation" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/remap" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ImgTrans/warp_affine" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ShapeDescriptors/bounding_rects_circles" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ShapeDescriptors/bounding_rotated_ellipses" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ShapeDescriptors/find_contours" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ShapeDescriptors/hull" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ShapeDescriptors/moments" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ShapeDescriptors/point_polygon_test" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/TrackingMotion/corner_subpixels" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/TrackingMotion/generic_corner_detector" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/TrackingMotion/good_features_to_track" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/TrackingMotion/harris_detector" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/core/AddingImages" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/core/discrete_fourier_transform" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/core/mat_mask_operations" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/core/mat_operations" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/features2D/Homography" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/features2D/akaze_matching" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/features2D/feature_description" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/features2D/feature_detection" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/features2D/feature_flann_matcher" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/features2D/feature_homography" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/highgui/trackbar" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/introduction/documentation" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ml/introduction_to_pca" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ml/introduction_to_svm" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/ml/non_linear_svms" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/objectDetection/cascade_classifier" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/photo/hdr_imaging" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/video/background_subtraction" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/video/meanshift" />
+          <root url="file://$USER_HOME$/opencv/sources/samples/java/tutorial_code/video/optical_flow" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library>
+        <CLASSES>
+          <root url="file://$USER_HOME$/opencv/build/java" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$USER_HOME$/opencv/build/java" />
+        </SOURCES>
+        <jarDirectory url="file://$USER_HOME$/opencv/build/java" recursive="false" />
+        <jarDirectory url="file://$USER_HOME$/opencv/build/java" recursive="false" type="SOURCES" />
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library">
+      <library name="MySQL">
+        <CLASSES />
+        <JAVADOC />
+        <SOURCES>
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/build/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/demo/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/generated/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/legacy/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/main/core-api/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/main/core-impl/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/main/protocol-impl/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/main/user-api/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/main/user-impl/java" />
+          <root url="jar://$USER_HOME$/Downloads/mysql-connector-j-9.5.0.zip!/mysql-connector-j-9.5.0/src/test/java" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="library" name="mysql-connector-j-9.5.0" level="project" />
+  </component>
+</module>
